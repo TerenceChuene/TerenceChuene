@@ -3,11 +3,11 @@
 > Live FIFA scout report — matched to the GitFut dashboard, auto-refreshed when I ship.
 
 <!-- FIFA-CARD:START -->
-<!-- Auto-updated by .github/workflows/update-fifa-card.yml — do not edit by hand -->
+<!-- Auto-updated by update-fifa-card.yml -->
 
 <p align="center">
   <a href="https://gitfut.com/TerenceChuene?country=ZA">
-    <img src="./assets/scout-report.png?t=mwkos1qi" alt="MADIMETJA TERENCE CHUENE FIFA scout report" width="920" />
+    <img src="./assets/scout-report.png?t=mwydhij7" alt="MADIMETJA TERENCE CHUENE FIFA scout report" width="920" />
   </a>
 </p>
 

@@ -1,0 +1,139 @@
+{
+  "login": "TerenceChuene",
+  "name": "Madimetja Terence Chuene ",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/155132652?s=480&u=cf026696064f8b2611a36909c41b61a83c2fd403&v=4",
+  "country": "za",
+  "club": "neutral",
+  "stats": {
+    "pac": 65,
+    "sho": 50,
+    "pas": 58,
+    "dri": 71,
+    "def": 46,
+    "phy": 64
+  },
+  "position": "CAM",
+  "family": "Playmaker",
+  "baseOVR": 60,
+  "overall": 61,
+  "finish": "bronze",
+  "finishLabel": "BRONZE",
+  "archetype": "Fantasista",
+  "archetypeBlurb": "the magician — a polyglot working across many stacks",
+  "topLanguage": "C#",
+  "languageLogo": {
+    "name": "C#",
+    "slug": "csharp-original"
+  },
+  "years": [
+    {
+      "year": 2023,
+      "commits": 0,
+      "prs": 0,
+      "reviews": 0,
+      "issues": 0,
+      "restricted": 0
+    },
+    {
+      "year": 2024,
+      "commits": 40,
+      "prs": 0,
+      "reviews": 0,
+      "issues": 0,
+      "restricted": 147
+    },
+    {
+      "year": 2025,
+      "commits": 62,
+      "prs": 2,
+      "reviews": 0,
+      "issues": 0,
+      "restricted": 71
+    },
+    {
+      "year": 2026,
+      "commits": 291,
+      "prs": 1,
+      "reviews": 0,
+      "issues": 0,
+      "restricted": 27
+    }
+  ],
+  "legacy": {
+    "L": 0.09539421821533214
+  },
+  "report": {
+    "skillMoves": 4,
+    "weakFoot": 2,
+    "workRate": {
+      "attack": "Med",
+      "defense": "Low"
+    },
+    "style": "Industrious",
+    "reasons": {
+      "skillMoves": "Technical range: 8 languages.",
+      "weakFoot": "Off-foot: your three weakest stats average 51/99.",
+      "workRate": "Attack Med from shipping output (commits, stars); defense Low from reviews & issues.",
+      "style": "Steadily active this year."
+    },
+    "playstyles": [
+      {
+        "name": "Polyglot",
+        "icon": "languages",
+        "plus": false,
+        "reason": "8 languages."
+      }
+    ],
+    "metrics": [
+      {
+        "label": "Commits",
+        "value": 318,
+        "unit": "commits",
+        "score": 71
+      },
+      {
+        "label": "Pull requests",
+        "value": 1,
+        "unit": "PRs",
+        "score": 9
+      },
+      {
+        "label": "Followers",
+        "value": 8,
+        "unit": "followers",
+        "score": 19
+      },
+      {
+        "label": "Languages",
+        "value": 8,
+        "unit": "languages",
+        "score": 78
+      },
+      {
+        "label": "Contributions",
+        "value": 641,
+        "unit": "contributions",
+        "score": 59
+      },
+      {
+        "label": "Account age",
+        "value": 3,
+        "unit": "yrs",
+        "score": 50
+      },
+      {
+        "label": "Active days",
+        "value": 33,
+        "unit": "days",
+        "score": 59
+      },
+      {
+        "label": "Repositories",
+        "value": 21,
+        "unit": "repos",
+        "score": 58
+      }
+    ]
+  },
+  "awards": []
+}
