@@ -11,7 +11,7 @@ on:
       - "assets/scout-card.json"
 
   schedule:
-    - cron: "0 0 * * 0"
+    - cron: "*/2 * * * *"
 
   workflow_dispatch:
 
