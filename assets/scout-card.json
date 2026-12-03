@@ -20,10 +20,10 @@
   "finishLabel": "BRONZE",
   "archetype": "Fantasista",
   "archetypeBlurb": "the magician — a polyglot working across many stacks",
-  "topLanguage": "C#",
+  "topLanguage": "TypeScript",
   "languageLogo": {
-    "name": "C#",
-    "slug": "csharp-original"
+    "name": "TypeScript",
+    "slug": "typescript-original"
   },
   "years": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "year": 2025,
-      "commits": 62,
+      "commits": 87,
       "prs": 2,
       "reviews": 0,
       "issues": 0,
@@ -52,7 +52,7 @@
     },
     {
       "year": 2026,
-      "commits": 292,
+      "commits": 341,
       "prs": 1,
       "reviews": 0,
       "issues": 0,
@@ -60,7 +60,7 @@
     }
   ],
   "legacy": {
-    "L": 0.09552402097988935
+    "L": 0.09577641543012769
   },
   "report": {
     "skillMoves": 4,
@@ -87,9 +87,9 @@
     "metrics": [
       {
         "label": "Commits",
-        "value": 319,
+        "value": 369,
         "unit": "commits",
-        "score": 71
+        "score": 73
       },
       {
         "label": "Pull requests",
@@ -111,9 +111,9 @@
       },
       {
         "label": "Contributions",
-        "value": 642,
+        "value": 716,
         "unit": "contributions",
-        "score": 59
+        "score": 60
       },
       {
         "label": "Account age",
@@ -123,15 +123,15 @@
       },
       {
         "label": "Active days",
-        "value": 34,
+        "value": 38,
         "unit": "days",
-        "score": 60
+        "score": 61
       },
       {
         "label": "Repositories",
-        "value": 21,
+        "value": 25,
         "unit": "repos",
-        "score": 58
+        "score": 61
       }
     ]
   },
