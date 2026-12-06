@@ -5,7 +5,7 @@
   "country": "za",
   "club": "neutral",
   "stats": {
-    "pac": 65,
+    "pac": 66,
     "sho": 50,
     "pas": 58,
     "dri": 71,
@@ -52,7 +52,7 @@
     },
     {
       "year": 2026,
-      "commits": 342,
+      "commits": 411,
       "prs": 1,
       "reviews": 0,
       "issues": 0,
@@ -60,7 +60,7 @@
     }
   ],
   "legacy": {
-    "L": 0.09588405367732081
+    "L": 0.09594338741712233
   },
   "report": {
     "skillMoves": 4,
@@ -87,9 +87,9 @@
     "metrics": [
       {
         "label": "Commits",
-        "value": 370,
+        "value": 439,
         "unit": "commits",
-        "score": 73
+        "score": 75
       },
       {
         "label": "Pull requests",
@@ -111,9 +111,9 @@
       },
       {
         "label": "Contributions",
-        "value": 717,
+        "value": 786,
         "unit": "contributions",
-        "score": 60
+        "score": 61
       },
       {
         "label": "Account age",
