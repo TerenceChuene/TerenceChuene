@@ -56,11 +56,11 @@
       "prs": 1,
       "reviews": 0,
       "issues": 0,
-      "restricted": 27
+      "restricted": 64
     }
   ],
   "legacy": {
-    "L": 0.09594338741712233
+    "L": 0.09600475063905008
   },
   "report": {
     "skillMoves": 4,
@@ -87,9 +87,9 @@
     "metrics": [
       {
         "label": "Commits",
-        "value": 439,
+        "value": 475,
         "unit": "commits",
-        "score": 75
+        "score": 76
       },
       {
         "label": "Pull requests",
@@ -111,7 +111,7 @@
       },
       {
         "label": "Contributions",
-        "value": 786,
+        "value": 823,
         "unit": "contributions",
         "score": 61
       },
@@ -123,9 +123,9 @@
       },
       {
         "label": "Active days",
-        "value": 38,
+        "value": 40,
         "unit": "days",
-        "score": 61
+        "score": 62
       },
       {
         "label": "Repositories",
