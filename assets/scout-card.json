@@ -57,10 +57,18 @@
       "reviews": 0,
       "issues": 0,
       "restricted": 67
+    },
+    {
+      "year": 2027,
+      "commits": 0,
+      "prs": 0,
+      "reviews": 0,
+      "issues": 0,
+      "restricted": 0
     }
   ],
   "legacy": {
-    "L": 0.097447292184088
+    "L": 0.09750805481510626
   },
   "report": {
     "skillMoves": 4,
