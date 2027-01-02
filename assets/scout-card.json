@@ -5,17 +5,17 @@
   "country": "za",
   "club": "neutral",
   "stats": {
-    "pac": 66,
+    "pac": 65,
     "sho": 50,
     "pas": 58,
-    "dri": 71,
+    "dri": 70,
     "def": 46,
-    "phy": 64
+    "phy": 65
   },
   "position": "CAM",
   "family": "Playmaker",
   "baseOVR": 60,
-  "overall": 61,
+  "overall": 62,
   "finish": "bronze",
   "finishLabel": "BRONZE",
   "archetype": "Fantasista",
@@ -68,7 +68,7 @@
     }
   ],
   "legacy": {
-    "L": 0.09750805481510626
+    "L": 0.17879146270874713
   },
   "report": {
     "skillMoves": 4,
@@ -77,12 +77,12 @@
       "attack": "Med",
       "defense": "Low"
     },
-    "style": "Industrious",
+    "style": "Explosive",
     "reasons": {
       "skillMoves": "Technical range: 8 languages.",
       "weakFoot": "Off-foot: your three weakest stats average 51/99.",
       "workRate": "Attack Med from shipping output (commits, stars); defense Low from reviews & issues.",
-      "style": "Steadily active this year."
+      "style": "A recent burst well above your usual pace."
     },
     "playstyles": [
       {
